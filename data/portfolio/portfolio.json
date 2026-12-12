@@ -2,87 +2,93 @@
   "positions": [
     {
       "code": "2491",
-      "buyPrice": 443,
+      "buyPrice": 443.00,
       "buyDate": "2026-01-01",
       "shares": 11
     },
     {
       "code": "2678",
-      "buyPrice": 1150,
+      "buyPrice": 1150.00,
       "buyDate": "2026-01-01",
       "shares": 3
     },
     {
       "code": "2791",
-      "buyPrice": 4410,
+      "buyPrice": 4267.50,
       "buyDate": "2026-01-01",
-      "shares": 2
+      "shares": 6
     },
     {
-      "code": "3697",
-      "buyPrice": 678,
+      "code": "2931",
+      "buyPrice": 336.97,
+      "buyDate": "2026-01-01",
+      "shares": 104
+    },
+    {
+      "code": "2980",
+      "buyPrice": 2048.71,
       "buyDate": "2026-01-01",
       "shares": 7
     },
     {
-      "code": "4180",
-      "buyPrice": 840,
+      "code": "3901",
+      "buyPrice": 1474.00,
       "buyDate": "2026-01-01",
       "shares": 4
     },
     {
-      "code": "4480",
-      "buyPrice": 2153,
+      "code": "4552",
+      "buyPrice": 487.90,
       "buyDate": "2026-01-01",
-      "shares": 2
-    },
-    {
-      "code": "4483",
-      "buyPrice": 2715.5,
-      "buyDate": "2026-01-01",
-      "shares": 2
+      "shares": 22
     },
     {
       "code": "4568",
-      "buyPrice": 2622,
-      "buyDate": "2026-01-01",
-      "shares": 3
-    },
-    {
-      "code": "4587",
-      "buyPrice": 1183,
-      "buyDate": "2026-01-01",
-      "shares": 3
-    },
-    {
-      "code": "4661",
-      "buyPrice": 2415.5,
-      "buyDate": "2026-01-01",
-      "shares": 2
-    },
-    {
-      "code": "5410",
-      "buyPrice": 2566,
-      "buyDate": "2026-01-01",
-      "shares": 2
-    },
-    {
-      "code": "6036",
-      "buyPrice": 2780.33,
-      "buyDate": "2026-01-01",
-      "shares": 3
-    },
-    {
-      "code": "6753",
-      "buyPrice": 630,
+      "buyPrice": 2674.70,
       "buyDate": "2026-01-01",
       "shares": 10
     },
     {
-      "code": "6869",
-      "buyPrice": 1500,
+      "code": "4587",
+      "buyPrice": 1081.86,
+      "buyDate": "2026-01-01",
+      "shares": 22
+    },
+    {
+      "code": "4819",
+      "buyPrice": 2182.00,
+      "buyDate": "2026-01-01",
+      "shares": 6
+    },
+    {
+      "code": "5410",
+      "buyPrice": 2625.55,
+      "buyDate": "2026-01-01",
+      "shares": 9
+    },
+    {
+      "code": "6088",
+      "buyPrice": 542.27,
+      "buyDate": "2026-01-01",
+      "shares": 18
+    },
+    {
+      "code": "6526",
+      "buyPrice": 1802.00,
       "buyDate": "2026-01-01",
       "shares": 3
+    },
+    {
+      "code": "6594",
+      "buyPrice": 1708.00,
+      "buyDate": "2026-01-01",
+      "shares": 5
+    },
+    {
+      "code": "6753",
+      "buyPrice": 577.54,
+      "buyDate": "2026-01-01",
+      "shares": 35
     },
     {
       "code": "7033",
@@ -92,15 +98,21 @@
     },
     {
       "code": "7071",
-      "buyPrice": 406.66,
+      "buyPrice": 374.31,
       "buyDate": "2026-01-01",
-      "shares": 27
+      "shares": 76
+    },
+    {
+      "code": "7201",
+      "buyPrice": 295.38,
+      "buyDate": "2026-01-01",
+      "shares": 39
     },
     {
       "code": "9603",
-      "buyPrice": 1045.5,
+      "buyPrice": 1024.36,
       "buyDate": "2026-01-01",
-      "shares": 6
+      "shares": 11
     }
   ]
 }
