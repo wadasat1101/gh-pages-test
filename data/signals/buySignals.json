@@ -1,110 +1,236 @@
 [
   {
-    "symbol": "2980",
+    "symbol": "5574",
     "market": "JP",
     "timeframe": "monthly",
-    "date": "2026-11-01",
-    "close": 1989,
-    "dev36": -39.8,
-    "tav36": 17069855146.9
-  },
-  {
-    "symbol": "4592",
-    "market": "JP",
-    "timeframe": "monthly",
-    "date": "2026-11-01",
-    "close": 848,
+    "date": "2026-12-01",
+    "close": 1670,
     "dev36": -39.4,
-    "tav36": 74262487138.9
+    "tav36": 16522420130.6
   },
   {
-    "symbol": "4587",
+    "symbol": "9227",
     "market": "JP",
     "timeframe": "monthly",
-    "date": "2026-11-01",
-    "close": 1081,
-    "dev36": -38.2,
-    "tav36": 31331257911.4
-  },
-  {
-    "symbol": "6753",
-    "market": "JP",
-    "timeframe": "monthly",
-    "date": "2026-11-01",
-    "close": 516,
-    "dev36": -35.5,
-    "tav36": 48595037536.4
-  },
-  {
-    "symbol": "1514",
-    "market": "JP",
-    "timeframe": "monthly",
-    "date": "2026-11-01",
-    "close": 546,
-    "dev36": -35.2,
-    "tav36": 171297293863.9
+    "date": "2026-12-01",
+    "close": 499,
+    "dev36": -38.4,
+    "tav36": 7464071308.3
   },
   {
     "symbol": "5410",
     "market": "JP",
     "timeframe": "monthly",
-    "date": "2026-11-01",
-    "close": 2442,
-    "dev36": -33.8,
-    "tav36": 8786694954.9
+    "date": "2026-12-01",
+    "close": 2307,
+    "dev36": -36.6,
+    "tav36": 8562563719.9
   },
   {
-    "symbol": "6594",
+    "symbol": "5707",
     "market": "JP",
     "timeframe": "monthly",
-    "date": "2026-11-01",
-    "close": 1788,
-    "dev36": -33.3,
-    "tav36": 378641108653.4
+    "date": "2026-12-01",
+    "close": 556,
+    "dev36": -36.6,
+    "tav36": 11171654452.8
   },
   {
-    "symbol": "3791",
+    "symbol": "1514",
     "market": "JP",
     "timeframe": "monthly",
-    "date": "2026-11-01",
-    "close": 1066,
-    "dev36": -31.6,
-    "tav36": 8579439086.5
-  },
-  {
-    "symbol": "4499",
-    "market": "JP",
-    "timeframe": "monthly",
-    "date": "2026-11-01",
-    "close": 1660,
-    "dev36": -31.6,
-    "tav36": 9762361655.6
+    "date": "2026-12-01",
+    "close": 530,
+    "dev36": -36.1,
+    "tav36": 167285900605.2
   },
   {
     "symbol": "4819",
     "market": "JP",
     "timeframe": "monthly",
-    "date": "2026-11-01",
-    "close": 2132,
-    "dev36": -30.7,
-    "tav36": 13562763833.5
+    "date": "2026-12-01",
+    "close": 1938,
+    "dev36": -36.1,
+    "tav36": 13233255261.2
   },
   {
-    "symbol": "2931",
+    "symbol": "5597",
     "market": "JP",
     "timeframe": "monthly",
-    "date": "2026-11-01",
-    "close": 313,
-    "dev36": -30.6,
-    "tav36": 8544510272.2
+    "date": "2026-12-01",
+    "close": 832,
+    "dev36": -36,
+    "tav36": 11360397902.8
+  },
+  {
+    "symbol": "3791",
+    "market": "JP",
+    "timeframe": "monthly",
+    "date": "2026-12-01",
+    "close": 999,
+    "dev36": -35.6,
+    "tav36": 8446079492.4
   },
   {
     "symbol": "5253",
     "market": "JP",
     "timeframe": "monthly",
-    "date": "2026-11-01",
-    "close": 1372,
-    "dev36": -30.2,
-    "tav36": 148509661125
+    "date": "2026-12-01",
+    "close": 1236,
+    "dev36": -35.6,
+    "tav36": 143460437713.9
+  },
+  {
+    "symbol": "7157",
+    "market": "JP",
+    "timeframe": "monthly",
+    "date": "2026-12-01",
+    "close": 1142,
+    "dev36": -35.2,
+    "tav36": 9246409777.8
+  },
+  {
+    "symbol": "5586",
+    "market": "JP",
+    "timeframe": "monthly",
+    "date": "2026-12-01",
+    "close": 647,
+    "dev36": -34.8,
+    "tav36": 11072745947.2
+  },
+  {
+    "symbol": "4480",
+    "market": "JP",
+    "timeframe": "monthly",
+    "date": "2026-12-01",
+    "close": 1989,
+    "dev36": -34.2,
+    "tav36": 22290478672.2
+  },
+  {
+    "symbol": "9166",
+    "market": "JP",
+    "timeframe": "monthly",
+    "date": "2026-12-01",
+    "close": 580,
+    "dev36": -34,
+    "tav36": 46973884527.2
+  },
+  {
+    "symbol": "4425",
+    "market": "JP",
+    "timeframe": "monthly",
+    "date": "2026-12-01",
+    "close": 1001,
+    "dev36": -33.5,
+    "tav36": 14381508019.4
+  },
+  {
+    "symbol": "9211",
+    "market": "JP",
+    "timeframe": "monthly",
+    "date": "2026-12-01",
+    "close": 1055,
+    "dev36": -33.5,
+    "tav36": 14344220633.3
+  },
+  {
+    "symbol": "4755",
+    "market": "JP",
+    "timeframe": "monthly",
+    "date": "2026-12-01",
+    "close": 550.5,
+    "dev36": -33.4,
+    "tav36": 344329013465.8
+  },
+  {
+    "symbol": "6594",
+    "market": "JP",
+    "timeframe": "monthly",
+    "date": "2026-12-01",
+    "close": 1763,
+    "dev36": -33.4,
+    "tav36": 377109522979.1
+  },
+  {
+    "symbol": "9501",
+    "market": "JP",
+    "timeframe": "monthly",
+    "date": "2026-12-01",
+    "close": 411.8,
+    "dev36": -33.4,
+    "tav36": 737619179211.1
+  },
+  {
+    "symbol": "4575",
+    "market": "JP",
+    "timeframe": "monthly",
+    "date": "2026-12-01",
+    "close": 551,
+    "dev36": -32.3,
+    "tav36": 8310991194.4
+  },
+  {
+    "symbol": "3901",
+    "market": "JP",
+    "timeframe": "monthly",
+    "date": "2026-12-01",
+    "close": 1408,
+    "dev36": -32,
+    "tav36": 18031813859.5
+  },
+  {
+    "symbol": "7794",
+    "market": "JP",
+    "timeframe": "monthly",
+    "date": "2026-12-01",
+    "close": 590,
+    "dev36": -31.9,
+    "tav36": 8539622225
+  },
+  {
+    "symbol": "9519",
+    "market": "JP",
+    "timeframe": "monthly",
+    "date": "2026-12-01",
+    "close": 596,
+    "dev36": -31.9,
+    "tav36": 17857105411.1
+  },
+  {
+    "symbol": "7069",
+    "market": "JP",
+    "timeframe": "monthly",
+    "date": "2026-12-01",
+    "close": 376,
+    "dev36": -31.7,
+    "tav36": 17530541533.3
+  },
+  {
+    "symbol": "5842",
+    "market": "JP",
+    "timeframe": "monthly",
+    "date": "2026-12-01",
+    "close": 2309,
+    "dev36": -31.6,
+    "tav36": 7648942389.6
+  },
+  {
+    "symbol": "2931",
+    "market": "JP",
+    "timeframe": "monthly",
+    "date": "2026-12-01",
+    "close": 301,
+    "dev36": -31.5,
+    "tav36": 8339145963
+  },
+  {
+    "symbol": "6526",
+    "market": "JP",
+    "timeframe": "monthly",
+    "date": "2026-12-01",
+    "close": 1758,
+    "dev36": -31.1,
+    "tav36": 717634556039.6
   }
 ]
