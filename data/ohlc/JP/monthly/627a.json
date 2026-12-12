@@ -1,0 +1,46 @@
+[
+  {
+    "time": "2026-09-01",
+    "open": 1244,
+    "high": 2507,
+    "low": 989,
+    "close": 2041,
+    "volume": 135899700,
+    "ma36": null,
+    "dev36": null,
+    "tav36": null
+  },
+  {
+    "time": "2026-10-01",
+    "open": 1911,
+    "high": 1967,
+    "low": 1082,
+    "close": 1145,
+    "volume": 51544700,
+    "ma36": null,
+    "dev36": null,
+    "tav36": null
+  },
+  {
+    "time": "2026-11-01",
+    "open": 1164,
+    "high": 1195,
+    "low": 860,
+    "close": 970,
+    "volume": 4197900,
+    "ma36": null,
+    "dev36": null,
+    "tav36": null
+  },
+  {
+    "time": "2026-12-01",
+    "open": 955,
+    "high": 991,
+    "low": 906,
+    "close": 982,
+    "volume": 844800,
+    "ma36": null,
+    "dev36": null,
+    "tav36": null
+  }
+]

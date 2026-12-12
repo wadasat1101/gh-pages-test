@@ -80,9 +80,20 @@
     "time": "2026-11-01",
     "open": 940,
     "high": 952,
-    "low": 908,
-    "close": 936,
-    "volume": 290500,
+    "low": 886,
+    "close": 904,
+    "volume": 605400,
+    "ma36": null,
+    "dev36": null,
+    "tav36": null
+  },
+  {
+    "time": "2026-12-01",
+    "open": 900,
+    "high": 937,
+    "low": 899,
+    "close": 932,
+    "volume": 293500,
     "ma36": null,
     "dev36": null,
     "tav36": null

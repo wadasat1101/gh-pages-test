@@ -1,0 +1,24 @@
+[
+  {
+    "time": "2026-11-01",
+    "open": 517,
+    "high": 551,
+    "low": 326,
+    "close": 391,
+    "volume": 21023700,
+    "ma36": null,
+    "dev36": null,
+    "tav36": null
+  },
+  {
+    "time": "2026-12-01",
+    "open": 399,
+    "high": 559,
+    "low": 380,
+    "close": 559,
+    "volume": 19644800,
+    "ma36": null,
+    "dev36": null,
+    "tav36": null
+  }
+]
